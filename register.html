@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON | Create Account</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+    <main class="auth-container">
+
+        <section class="auth-card">
+
+            <div class="logo">
+                <h1>NEON<span>.</span></h1>
+                <p>JOIN THE SYSTEM</p>
+            </div>
+
+            <div class="form-heading">
+                <h2>Create Account</h2>
+                <p>Register to access NEON.</p>
+            </div>
+
+            <form id="register-form">
+
+                <div class="input-group">
+                    <label for="email">EMAIL ADDRESS</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="password">PASSWORD</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Create a password"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="confirm-password">CONFIRM PASSWORD</label>
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        placeholder="Confirm your password"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+                <button type="submit" id="register-button">
+                    CREATE ACCOUNT
+                </button>
+
+                <p id="message" class="message"></p>
+
+            </form>
+
+            <div class="form-footer">
+                <p>
+                    Already registered?
+                    <a href="index.html">Sign In</a>
+                </p>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>NEON AUTHENTICATION SYSTEM</p>
+        </footer>
+
+    </main>
+
+    <script type="module" src="static/js/register.js"></script>
+
+</body>
+</html>
+
