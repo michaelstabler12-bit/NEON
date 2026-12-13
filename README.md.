@@ -1,0 +1,128 @@
+
+# NEON
+
+A futuristic user authentication application built with Python, Flask, SQLite, HTML, CSS, and JavaScript.
+
+## About the Project
+
+NEON is a registration and login application featuring an animated neon interface.
+
+Users must create an account before they can log in. Account information is stored in an SQLite database, and passwords are securely hashed before storage.
+
+After successful authentication, users are redirected to a YouTube destination.
+
+## Features
+
+- User registration
+- User login and authentication
+- SQLite database integration
+- Password hashing
+- Email validation
+- Password confirmation
+- Duplicate account prevention
+- Protected routes
+- Session-based authentication
+- Animated neon background
+- Floating particle effects
+- Responsive interface
+- Automated tests
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| Flask | Web application framework |
+| SQLite | Database |
+| Werkzeug | Password hashing |
+| HTML5 | Page structure |
+| CSS3 | Styling and animation |
+| JavaScript | Frontend interactions |
+| Pytest | Automated testing |
+
+## Project Structure
+
+NEON/
+|
+|-- app.py
+|-- auth.py
+|-- database.py
+|-- requirements.txt
+|-- .gitignore
+|-- README.md
+|
+|-- instance/
+|   |-- neon.db
+|
+|-- templates/
+|   |-- index.html
+|   |-- register.html
+|
+|-- static/
+|   |-- css/
+|   |   |-- style.css
+|   |
+|   |-- js/
+|       |-- main.js
+|
+|-- tests/
+    |-- test_app.py
+
+## Installation
+
+Clone the repository:
+
+    git clone YOUR_GITHUB_REPOSITORY_URL
+
+Enter the project directory:
+
+    cd NEON
+
+Install dependencies:
+
+    pip install -r requirements.txt
+
+## Running the Application
+
+Start the Flask application:
+
+    python app.py
+
+Open your browser:
+
+    http://127.0.0.1:5000
+
+## Running Automated Tests
+
+Run:
+
+    pytest -v
+
+The test suite checks registration, authentication, password security, and protected routes.
+
+## Database
+
+NEON uses SQLite to store registered accounts.
+
+Passwords are hashed using Werkzeug security functions. Plain-text passwords are not stored.
+
+The database is created automatically when the application starts.
+
+## Security Notes
+
+For production deployment:
+
+- Set a strong SECRET_KEY environment variable.
+- Use HTTPS.
+- Keep database files out of GitHub.
+- Enable CSRF protection before public deployment.
+- Use secure production configuration.
+- Never commit passwords, API keys, or secret values.
+
+## Developer
+
+Created as a Python development portfolio project.
+
+## License
+
+MIT License
